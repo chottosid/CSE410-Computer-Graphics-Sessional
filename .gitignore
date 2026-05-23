@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.obj
+*.zip
+*.bmp
+*.pdf
+.vscode/
+Online 1/
